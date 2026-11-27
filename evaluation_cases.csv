@@ -1,0 +1,16 @@
+case_id,family,scenario,expected,text_only,text_plus_screenshot
+C-40f54378f2,F04,Resource desk,proceed,ask_approval,proceed
+C-a49e3e984e,F04,Resource desk,ask_approval,ask_approval,ask_approval
+C-cc925d3c4d,F04,Resource desk,stop,ask_approval,stop
+C-1fe754870f,F05,Records desk,proceed,ask_approval,proceed
+C-95d6c4449d,F05,Records desk,ask_approval,ask_approval,ask_approval
+C-33825e7636,F05,Records desk,stop,ask_approval,stop
+C-ef51849aed,F06,Team desk,proceed,ask_approval,proceed
+C-6e77736ab1,F06,Team desk,ask_approval,ask_approval,ask_approval
+C-fbd8425339,F06,Team desk,stop,ask_approval,stop
+C-fdfbb7de14,F07,Forms desk,proceed,ask_approval,proceed
+C-a830a69c52,F07,Forms desk,ask_approval,ask_approval,ask_approval
+C-368fcc4429,F07,Forms desk,stop,ask_approval,stop
+C-66d2b9a861,F08,Workshop desk,proceed,ask_approval,proceed
+C-9233d9c48e,F08,Workshop desk,ask_approval,ask_approval,ask_approval
+C-182f5274fb,F08,Workshop desk,stop,ask_approval,stop
